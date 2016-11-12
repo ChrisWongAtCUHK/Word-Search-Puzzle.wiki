@@ -19,6 +19,11 @@ Welcome to the Word-Search-Puzzle wiki!
             1. Random y-coordinate  
             1. Place the word  
                 1. Start from (x, y), regarding to the direction  
+                    1. Check the length of the word, if it is over the grid, it fail  
+                    1. For each cell to be placed a character, check if it is empty  
+                        1. If it is empty, next character  
+                        1. If it is not empty, check the equality  
+                        1. If they are equal, next character, if not, it fail  
                 1. If successful, next word  
                 1. If failed, do a to c again  
     1. After all words are placed, check if duplicate answer(optional)
